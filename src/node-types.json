@@ -81,6 +81,26 @@
     "type": "applicative",
     "named": true,
     "fields": {
+      "format": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "enum_tag",
+            "named": true
+          }
+        ]
+      },
+      "package": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "ident",
+            "named": true
+          }
+        ]
+      },
       "s": {
         "multiple": false,
         "required": false,
@@ -2007,6 +2027,10 @@
   },
   {
     "type": "_",
+    "named": false
+  },
+  {
+    "type": "as",
     "named": false
   },
   {
