@@ -173,7 +173,8 @@ export default grammar({
 
     //grammar.lalrpop: 242
     applicative: $ => choice(
-      seq("import", field("s", $.static_string)),
+      seq("import", field("s", $.static_string), optional(seq("as", field("format", $.enum_tag)))),
+      seq("import", field("package", $.ident)),
       $.type_array,
       // To avoid ambiguity with vanilla function application, we use
       // precedence, while the original LALRPOP grammar does things a bit
